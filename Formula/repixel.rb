@@ -1,8 +1,8 @@
 class Repixel < Formula
   desc "Recolor and upscale pixel art and animations without blurring"
   homepage "https://github.com/dithernaut/repixel"
-  url "https://github.com/dithernaut/repixel/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "09bab593824298e0ef5fc20f06a0a3096a73bbe6d1ad265df71edaaf521329fe"
+  url "https://github.com/dithernaut/repixel/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "a73ed4776418ebd42d47afa0436d28b01756f422b7b509253462d06dc354a526"
   license "MIT"
 
   depends_on "ffmpeg"
