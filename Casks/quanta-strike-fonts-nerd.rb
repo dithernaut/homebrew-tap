@@ -1,6 +1,6 @@
 cask "quanta-strike-fonts-nerd" do
-  version "0.6.3"
-  sha256 "dd9bc7701458ddb6012362102233cc76df9593c92eecee0261f2e2177a259239"
+  version "0.7.0"
+  sha256 "b73b3454d8ca8b56ec0aec606189533881b2f95516f74b5a0ea77e6b7403dcd6"
 
   url "https://github.com/dithernaut/quanta-strike/releases/download/v#{version}/quanta-strike-nerd.zip"
   name "Quanta Strike Nerd Font"

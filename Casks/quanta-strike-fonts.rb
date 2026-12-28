@@ -1,6 +1,6 @@
 cask "quanta-strike-fonts" do
-  version "0.6.3"
-  sha256 "3cc0612dc1a000b0445f6b218649eeddce8d04637f8f06724f53c2d60f9f6766"
+  version "0.7.0"
+  sha256 "b801b9989e47b299b195c872d13c4c5e02657f0cb0823e7e0dda9fdd50291e4f"
 
   url "https://github.com/dithernaut/quanta-strike/releases/download/v#{version}/quanta-strike.zip"
   name "Quanta Strike"
